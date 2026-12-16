@@ -5,13 +5,13 @@
 }
 
 h1 {
-    font-family: "roca", sans-serif;
+    font-family: "minute", sans-serif;
     font-style: normal;
     color: #45151B;
 }
 
 h2 {
-    font-family: "roca", sans-serif;
+    font-family: "minute", sans-serif;
     font-style: normal;
     color: thistle;
 }
@@ -77,22 +77,72 @@ nav ul li a:hover {
 }
 
 .heroLinks {
-    width: 50%;
+    width: 40%;
 }
 
 .heroLinks img {
+    width: 90%;
+    margin-top: 100px;
     position: relative;
     top: 0.25rem;
 }
 
+.heroRechts {
+    width: 60%;
+}
+
 .heroRechts h1 {
-    font-family: "roca", sans-serif;
-    font-size: 130px;
+    font-family: "minute", sans-serif;
+    font-size: 200px;
+    position: absolute;
+    top: 100px;
+}
+
+.heroRechts h2 {
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 120px;
+}
+
+.ondertitelMarketing {
+    font-family: "nunito-sans extrabold", sans-serif;
+    font-weight: 1000;
+    position: absolute;
+    top: 350px;
+}
+
+.ondertitelDesign {
+    font-family: "nunito-sans extrabold", sans-serif;
+    font-weight: 1000;
+    position: absolute;
+    top: 350px;
+    right: 70px;
+}
+
+.heroRechts img {
+    position: absolute;
+    top: 488px;
+    height: 100px;
+    width: 1000px;
 }
 
 .overMezelf {
-    width: 50%;
     margin-left: 1rem;
+    display: flex;
+}
+
+.overMezelfLinks {
+    width: 40%;
+}
+
+.overMezelfLinks h2 {
+    font-size: 50px;
+    margin-top: 70px;
+}
+
+.overMezelfRechts {
+    width: 60%;
 }
 
 .overMezelf button {
