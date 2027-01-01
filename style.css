@@ -8,7 +8,7 @@
   tekst: #2B1014
 
   Classes zonder voorvoegsel zijn gemeenschappelijk.
-  home_ = homepage, WVB_ = werkveldbezoek
+  home_ = homepage, WVB_ = werkveldbezoek, PR_ = projecten
 */
 
 /* ==========================================================
@@ -444,7 +444,118 @@ a:focus-visible {
 }
 
 /* ==========================================================
-   5. Animaties
+   5. Projecten
+   ========================================================== */
+.home_kaart h3 a {
+    color: #4A0B1F;
+}
+
+.PR_intro {
+    padding: 60px 1.5rem;
+    background-color: #B8708C;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.PR_sectie {
+    scroll-margin-top: 3rem;
+}
+
+.PR_roze {
+    background-color: #F58CB4;
+}
+
+.PR_roze h2 {
+    color: #4A0B1F;
+}
+
+.PR_inhoud {
+    max-width: 73rem;
+    margin: 0 auto;
+    padding: 60px 1.5rem;
+}
+
+.PR_soort {
+    font-weight: 800;
+}
+
+.PR_tekst {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.PR_tekst div:first-child {
+    grid-column: 1 / -1;
+    max-width: 50rem;
+}
+
+.PR_tekst p + p {
+    margin-top: 1rem;
+}
+
+.PR_breed {
+    width: 100%;
+    margin-bottom: 2rem;
+    border-radius: 20px;
+}
+
+.PR_twee {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 2rem;
+}
+
+.PR_gelijk {
+    grid-template-columns: 1fr 1fr;
+}
+
+.PR_scherm {
+    width: 100%;
+    height: 32rem;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.PR_beeld {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.PR_concepten {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.PR_concepten li {
+    padding: 1.5rem;
+    border: 2px solid #4A0B1F;
+    border-radius: 20px;
+}
+
+.PR_concepten strong {
+    display: block;
+}
+
+.PR_posters {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.PR_posters figcaption {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+/* ==========================================================
+   6. Animaties
    ========================================================== */
 @keyframes band-scroll {
     from {
@@ -471,7 +582,7 @@ a:focus-visible {
 }
 
 /* ==========================================================
-   6. Tablet
+   7. Tablet
    ========================================================== */
 @media (max-width: 899px) {
     .home_hero {
@@ -509,10 +620,19 @@ a:focus-visible {
     .WVB_match {
         grid-template-columns: 1fr;
     }
+
+    .PR_tekst,
+    .PR_concepten {
+        grid-template-columns: 1fr;
+    }
+
+    .PR_posters {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 /* ==========================================================
-   7. Gsm
+   8. Gsm
    ========================================================== */
 @media (max-width: 599px) {
     .home_hero h1 {
@@ -540,5 +660,9 @@ a:focus-visible {
 
     .WVB_slot {
         margin: 40px auto;
+    }
+
+    .PR_twee {
+        grid-template-columns: 1fr;
     }
 }
